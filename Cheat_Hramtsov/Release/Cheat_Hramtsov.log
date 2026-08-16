@@ -1,0 +1,15 @@
+﻿  imgui_impl_dx9.cpp
+C:\Users\dienj\Desktop\проект\CheatHramtsov\Cheat_Hramtsov\imgui_impl_dx9.cpp(260,78): error C2039: "GetTexID": не является членом "ImDrawCmd".
+      C:\Users\dienj\Desktop\проект\CheatHramtsov\Cheat_Hramtsov\imgui\imgui.h(1805,8):
+       см. объявление "ImDrawCmd"
+  
+C:\Users\dienj\Desktop\проект\CheatHramtsov\Cheat_Hramtsov\imgui_impl_dx9.cpp(260,42): error C2737: "texture": необходимо инициализировать объект const
+C:\Users\dienj\Desktop\проект\CheatHramtsov\Cheat_Hramtsov\imgui_impl_dx9.cpp(322,19): error C2039: "TexPixelsUseColors": не является членом "ImFontAtlas".
+      C:\Users\dienj\Desktop\проект\CheatHramtsov\Cheat_Hramtsov\imgui\imgui.h(2107,8):
+       см. объявление "ImFontAtlas"
+  
+C:\Users\dienj\Desktop\проект\CheatHramtsov\Cheat_Hramtsov\imgui_impl_dx9.cpp(346,19): error C2039: "TexPixelsUseColors": не является членом "ImFontAtlas".
+      C:\Users\dienj\Desktop\проект\CheatHramtsov\Cheat_Hramtsov\imgui\imgui.h(2107,8):
+       см. объявление "ImFontAtlas"
+  
+  main.cpp
